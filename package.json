@@ -1,0 +1,16 @@
+{
+  "name": "microservices-assignment",
+  "version": "1.0.0",
+  "description": "Microservice-based application with Nest.js backend and Next.js frontend",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start:product": "cd backend/product-service && npm run start:dev",
+    "start:order": "cd backend/order-service && npm run start:dev",
+    "start:gateway": "cd backend/api-gateway && npm run start:dev",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["microservices", "nestjs", "nextjs"],
+  "author": "",
+  "license": "ISC"
+}
+
